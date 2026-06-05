@@ -65,11 +65,18 @@ open_to: Internships, Collaborations, Open Source
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Firestore](https://img.shields.io/badge/Firestore-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+### Desktop & Other
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![WinForms](https://img.shields.io/badge/Windows_Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ### Tools & DevOps
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 
@@ -105,6 +112,24 @@ open_to: Internships, Collaborations, Open Source
 - 🔥 **Real-time Data** — Firebase Firestore for live updates across dashboards
 
 **Tech:** React 19 · Redux Toolkit · Vite · Firebase · Chart.js · Framer Motion
+
+</details>
+
+<details>
+<summary><b>📚 Student Management System — IT Diploma Final Project</b></summary>
+<br/>
+
+> A desktop-based student management system built with C# Windows Forms and SQL Server.
+
+**Key Highlights:**
+- 👨‍🏫 **3 User Roles** — Teacher, Student & Parent portals with separate authentication
+- 📝 **Full CRUD Operations** — Student registration with auto-generated index numbers
+- 📊 **Academic Tracking** — Subject marks entry, totals, and percentage calculation
+- 🧮 **Built-in Tools** — Calculator and personal notes system
+- ✅ **Input Validation** — NIC, phone number, and form validation
+- 💾 **SQL Server Backend** — Relational database with 7 tables
+
+**Tech:** C# · .NET Framework · Windows Forms · SQL Server
 
 </details>
 
