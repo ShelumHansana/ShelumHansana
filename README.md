@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:6c63ff&height=220&section=header&text=Shelum%20Hansana&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20ICT%20Undergraduate&descSize=18&descAlignY=55&descColor=a9b1d6" width="100%" />
 
 <!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Building+Smart+Solutions+with+Modern+Tech+%F0%9F%9A%80;Passionate+about+Education+Technology+%F0%9F%8E%93;React+%7C+Firebase+%7C+Python+%7C+FastAPI+Developer+%F0%9F%92%BB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=600&height=50&lines=Building+Smart+Solutions+with+Modern+Tech+%F0%9F%9A%80;Passionate+about+Education+Technology+%F0%9F%8E%93;React+%7C+Firebase+%7C+Python+%7C+FastAPI+Developer+%F0%9F%92%BB)](https://git.io/typing-svg)
 
 <br/>
 
@@ -12,8 +12,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ShelumHansana-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShelumHansana)
 [![Email](https://img.shields.io/badge/Email-shelumh5%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shelumh5@gmail.com)
 [![Location](https://img.shields.io/badge/📍_Galle,_Sri_Lanka-0077B5?style=for-the-badge)](https://github.com/ShelumHansana)
-
-<img src="https://komarev.com/ghpvc/?username=ShelumHansana&style=for-the-badge&color=6c63ff&label=PROFILE+VIEWS" />
+[![Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FShelumHansana&count_bg=%236C63FF&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=views&edge_flat=false)](https://hits.seeyoufarm.com)
 
 </div>
 
