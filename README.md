@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:6c63ff&height=220&section=header&text=Shelum%20Hansana&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20ICT%20Undergraduate&descSize=18&descAlignY=55&descColor=a9b1d6" width="100%" />
 
 <!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=600&height=50&lines=Building+Smart+Solutions+with+Modern+Tech+%F0%9F%9A%80;Passionate+about+Education+Technology+%F0%9F%8E%93;React+%7C+Firebase+%7C+Python+%7C+FastAPI+Developer+%F0%9F%92%BB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1000&color=6C63FF&center=true&multiline=true&repeat=true&width=750&height=120&lines=Building+Smart+Solutions+with+Modern+Tech+%F0%9F%9A%80;Passionate+about+Education+Technology+%F0%9F%8E%93;React+%7C+Firebase+%7C+Python+%7C+FastAPI+Developer+%F0%9F%92%BB)](https://git.io/typing-svg)
 
 <br/>
 
