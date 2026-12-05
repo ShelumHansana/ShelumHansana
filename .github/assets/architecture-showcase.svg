@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgArch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes stream { to { stroke-dashoffset: -40; } }
+      @keyframes pulseBar { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+      .connector { stroke-dasharray: 5 5; animation: stream 1.8s linear infinite; }
+      .bar-glow { animation: pulseBar 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="20" fill="url(#bgArch)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="19.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Section Header -->
+  <text x="36" y="38" class="mono" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1.5">⚡ ENGINEERING ARCHITECTURE &amp; CORE CAPABILITIES</text>
+  <text x="1164" y="38" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">END-TO-END FULL-STACK PIPELINE</text>
+  <line x1="36" y1="52" x2="1164" y2="52" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Animated Horizontal Backbone -->
+  <line x1="160" y1="152" x2="1040" y2="152" stroke="url(#lineGrad)" stroke-width="2" stroke-opacity="0.45" class="connector"/>
+
+  <!-- Domain 1: Modern Web & UI -->
+  <g transform="translate(36, 72)">
+    <rect width="264" height="162" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#0c4a6e"/>
+    <text x="37" y="43" text-anchor="middle" class="sans" font-size="19">🌐</text>
+    <text x="68" y="34" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">Frontend &amp; 3D UX</text>
+    <text x="68" y="52" class="mono" font-size="11" fill="#38bdf8">SPA • PWA • WebGL</text>
+    <text x="18" y="82" class="sans" font-size="12.5" fill="#94a3b8">React 19, TypeScript, Redux,</text>
+    <text x="18" y="100" class="sans" font-size="12.5" fill="#94a3b8">Three.js, Leaflet &amp; Framer</text>
+    <rect x="18" y="126" width="228" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="126" width="212" height="6" rx="3" fill="#38bdf8" class="bar-glow"/>
+    <text x="18" y="149" class="mono" font-size="10.5" fill="#64748b">Responsive &amp; Motion-First</text>
+  </g>
+
+  <!-- Domain 2: Backend, Cloud & CI/CD -->
+  <g transform="translate(324, 72)">
+    <rect width="264" height="162" rx="14" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#1e1b4b"/>
+    <text x="37" y="43" text-anchor="middle" class="sans" font-size="19">☁️</text>
+    <text x="68" y="34" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">Backend &amp; Cloud</text>
+    <text x="68" y="52" class="mono" font-size="11" fill="#818cf8">REST APIs • Real-Time DB</text>
+    <text x="18" y="82" class="sans" font-size="12.5" fill="#94a3b8">FastAPI, Node.js, Firebase,</text>
+    <text x="18" y="100" class="sans" font-size="12.5" fill="#94a3b8">Firestore, SQL Server &amp; Docker</text>
+    <rect x="18" y="126" width="228" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="126" width="204" height="6" rx="3" fill="#818cf8" class="bar-glow"/>
+    <text x="18" y="149" class="mono" font-size="10.5" fill="#64748b">GitHub Actions &amp; Vercel CI/CD</text>
+  </g>
+
+  <!-- Domain 3: AI & Machine Learning -->
+  <g transform="translate(612, 72)">
+    <rect width="264" height="162" rx="14" fill="#0f172a" stroke="#c084fc" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#3b0764"/>
+    <text x="37" y="43" text-anchor="middle" class="sans" font-size="19">🧠</text>
+    <text x="68" y="34" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">AI &amp; ML Engines</text>
+    <text x="68" y="52" class="mono" font-size="11" fill="#c084fc">LLM Agents • RandomForest</text>
+    <text x="18" y="82" class="sans" font-size="12.5" fill="#94a3b8">Google Gemini AI, scikit-learn,</text>
+    <text x="18" y="100" class="sans" font-size="12.5" fill="#94a3b8">Hybrid Expert Rules &amp; Voice</text>
+    <rect x="18" y="126" width="228" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="126" width="196" height="6" rx="3" fill="#c084fc" class="bar-glow"/>
+    <text x="18" y="149" class="mono" font-size="10.5" fill="#64748b">Domain-Grounded Diagnostics</text>
+  </g>
+
+  <!-- Domain 4: Native, Desktop & Edge IoT -->
+  <g transform="translate(900, 72)">
+    <rect width="264" height="162" rx="14" fill="#0f172a" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#064e3b"/>
+    <text x="37" y="43" text-anchor="middle" class="sans" font-size="19">⚡</text>
+    <text x="68" y="34" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">Desktop, Mobile &amp; IoT</text>
+    <text x="68" y="52" class="mono" font-size="11" fill="#34d399">Android • Win32 • ESP32</text>
+    <text x="18" y="82" class="sans" font-size="12.5" fill="#94a3b8">Capacitor Android, Python ADB,</text>
+    <text x="18" y="100" class="sans" font-size="12.5" fill="#94a3b8">C# WinForms &amp; ESP32 Firmware</text>
+    <rect x="18" y="126" width="228" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="126" width="200" height="6" rx="3" fill="#34d399" class="bar-glow"/>
+    <text x="18" y="149" class="mono" font-size="10.5" fill="#64748b">Hardware-Software Integration</text>
+  </g>
+</svg>

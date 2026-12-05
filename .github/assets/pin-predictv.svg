@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 186" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .dot { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="580" height="186" rx="14" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="578.5" height="184.5" rx="13.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="24" y="182" width="532" height="3" rx="1.5" fill="url(#accent)" opacity="0.8"/>
+
+  <text x="26" y="40" class="sans" font-size="20" font-weight="700" fill="#f8fafc">🏍️ PredictV</text>
+  <rect x="424" y="20" width="130" height="24" rx="12" fill="#3b0764" stroke="#c084fc" stroke-opacity="0.4"/>
+  <circle cx="440" cy="32" r="4" fill="#c084fc" class="dot"/>
+  <text x="496" y="36" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#c084fc">98.1% CV ML</text>
+
+  <text x="26" y="74" class="sans" font-size="13.5" fill="#94a3b8">Bilingual (EN/SI) petrol motorbike fault diagnostic engine combining</text>
+  <text x="26" y="96" class="sans" font-size="13.5" fill="#94a3b8">expert rules, EngineFaultDB RandomForest ML &amp; interactive Three.js 3D UI.</text>
+
+  <g transform="translate(26, 118)">
+    <rect x="0" y="0" width="88" height="22" rx="6" fill="#1e293b"/>
+    <text x="44" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#60a5fa">TypeScript</text>
+    <rect x="96" y="0" width="76" height="22" rx="6" fill="#1e293b"/>
+    <text x="134" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#34d399">FastAPI</text>
+    <rect x="180" y="0" width="78" height="22" rx="6" fill="#1e293b"/>
+    <text x="219" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#f472b6">Three.js</text>
+    <rect x="266" y="0" width="98" height="22" rx="6" fill="#1e293b"/>
+    <text x="315" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#fbbf24">scikit-learn</text>
+  </g>
+
+  <circle cx="32" cy="162" r="5" fill="#3178c6"/>
+  <text x="44" y="166" class="sans" font-size="12" fill="#cbd5e1">TypeScript &amp; Python</text>
+  <text x="554" y="166" text-anchor="end" class="mono" font-size="11.5" fill="#c084fc">View Repository →</text>
+</svg>

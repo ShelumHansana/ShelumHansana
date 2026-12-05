@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" height="100%">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <path fill="url(#wave1)" d="M0,42 C300,92 600,-8 900,42 C1050,67 1150,30 1200,22 L1200,110 L0,110 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,42 C300,92 600,-8 900,42 C1050,67 1150,30 1200,22 L1200,110 L0,110 Z;
+              M0,25 C300,-5 600,88 900,28 C1050,8 1150,55 1200,40 L1200,110 L0,110 Z;
+              M0,42 C300,92 600,-8 900,42 C1050,67 1150,30 1200,22 L1200,110 L0,110 Z"/>
+  </path>
+  <path fill="url(#wave2)" d="M0,58 C350,18 700,95 1200,48 L1200,110 L0,110 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,58 C350,18 700,95 1200,48 L1200,110 L0,110 Z;
+              M0,48 C350,90 700,22 1200,62 L1200,110 L0,110 Z;
+              M0,58 C350,18 700,95 1200,48 L1200,110 L0,110 Z"/>
+  </path>
+  <text x="600" y="92" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8" letter-spacing="1">ENGINEERED WITH PRECISION BY SHELUM HANSANA • GALLE, SRI LANKA</text>
+</svg>

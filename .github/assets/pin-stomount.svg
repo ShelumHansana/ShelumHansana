@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 186" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .dot { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="580" height="186" rx="14" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="578.5" height="184.5" rx="13.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="24" y="182" width="532" height="3" rx="1.5" fill="url(#accent)" opacity="0.8"/>
+
+  <text x="26" y="40" class="sans" font-size="20" font-weight="700" fill="#f8fafc">⚡ StoMount</text>
+  <rect x="424" y="20" width="130" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <circle cx="440" cy="32" r="4" fill="#fbbf24" class="dot"/>
+  <text x="496" y="36" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#fbbf24">v1.2.0 WIN32</text>
+
+  <text x="26" y="74" class="sans" font-size="13.5" fill="#94a3b8">Zero-dependency Windows desktop utility unlocking Android Adopted</text>
+  <text x="26" y="96" class="sans" font-size="13.5" fill="#94a3b8">Storage over bundled ADB with batch app migration &amp; Auto-Move daemon.</text>
+
+  <g transform="translate(26, 118)">
+    <rect x="0" y="0" width="74" height="22" rx="6" fill="#1e293b"/>
+    <text x="37" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#38bdf8">Python 3</text>
+    <rect x="82" y="0" width="96" height="22" rx="6" fill="#1e293b"/>
+    <text x="130" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#34d399">Android ADB</text>
+    <rect x="186" y="0" width="90" height="22" rx="6" fill="#1e293b"/>
+    <text x="231" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#fbbf24">PyInstaller</text>
+    <rect x="284" y="0" width="88" height="22" rx="6" fill="#1e293b"/>
+    <text x="328" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#a78bfa">Inno Setup</text>
+  </g>
+
+  <circle cx="32" cy="162" r="5" fill="#3572A5"/>
+  <text x="44" y="166" class="sans" font-size="12" fill="#cbd5e1">Python &amp; Windows</text>
+  <text x="554" y="166" text-anchor="end" class="mono" font-size="11.5" fill="#fbbf24">View Repository →</text>
+</svg>
